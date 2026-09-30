@@ -1,3 +1,6 @@
+<style>
+  h1:first-of-type { display: none; }
+</style>
 # Privacy Policy for Legend of the Golden Dragon
 Last updated: 30-09-2026
 
