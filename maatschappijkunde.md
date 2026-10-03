@@ -14,7 +14,7 @@ Maatschappijkunde Maatje wordt ontwikkeld en beheerd door **AppPe@rl**.
 
 Heeft u vragen over privacy of over de werking van de app? Neem dan contact met ons op via:
 
-**E-mailadres:** [JOUW E-MAILADRES]
+**E-mailadres:** webpearl@proton.me
 
 ## 3. Welke persoonsgegevens verzamelt de app?
 
@@ -101,7 +101,7 @@ Neem dan contact op met:
 
 **AppPe@rl**
 
-**E-mailadres:** [JOUW E-MAILADRES]
+**E-mailadres:** webpearl@proton.me
 
 ---
 
