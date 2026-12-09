@@ -1,3 +1,6 @@
+<style>
+  h1:first-of-type { display: none; }
+</style>
 # Privacybeleid – Examen Maatje
 
 **Laatst bijgewerkt: 3 oktober 2026**
